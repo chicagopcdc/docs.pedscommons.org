@@ -2,6 +2,7 @@ Link to [Data Release Updates](https://docs.pedscommons.org/DataReleases/)
 
 | Version | Release Date &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;| Description |
 | ------- | -------------- | ----------------------------|
+| v1.58.0 | January 12, 2026 | Improvements in admin functions; minor UI improvements. |
 | v1.57.0 | December 8, 2026 | Improvements in admin functions; minor UI improvements. |
 | v1.56.0 | November 10, 2026 | Improvements in admin functions; minor UI improvements. |
 | v1.55.0 | October 13, 2026 | Improvements in admin functions; minor UI improvements. |
