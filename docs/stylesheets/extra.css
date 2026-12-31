@@ -11,3 +11,57 @@
 .md-typeset h2,h3{
   font-weight:600;
 }
+
+.documentation-quick-links {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  margin: 1.5rem 0;
+}
+
+.documentation-card {
+  display: flex;
+  flex-direction: column;
+  min-height: 7.5rem;
+  padding: 1.25rem;
+  border: 1px solid #d7e2e8;
+  border-radius: 0.35rem;
+  color: var(--md-default-fg-color);
+  text-decoration: none;
+  transition: border-color 150ms ease, box-shadow 150ms ease, transform 150ms ease;
+}
+
+.documentation-card:hover,
+.documentation-card:focus-visible {
+  border-color: #155f83;
+  box-shadow: 0 0.25rem 0.75rem rgba(21, 95, 131, 0.12);
+  transform: translateY(-1px);
+}
+
+.documentation-card__title {
+  color: #155f83;
+  font-size: 1.05rem;
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+.documentation-card__description {
+  margin-top: 0.5rem;
+  color: var(--md-default-fg-color);
+  line-height: 1.5;
+}
+
+.documentation-support {
+  margin-top: 1.25rem;
+  text-align: center;
+}
+
+@media screen and (max-width: 44.9375em) {
+  .documentation-quick-links {
+    grid-template-columns: 1fr;
+  }
+
+  .documentation-card {
+    min-height: 0;
+  }
+}
